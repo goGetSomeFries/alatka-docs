@@ -1,0 +1,72 @@
+baseURL = "https://goGetSomeFries.github.io/alatka-docs/"
+title = "Alatka 文档"
+theme = "PaperMod"
+
+defaultContentLanguage = "zh"
+defaultContentLanguageInSubdir = true
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[languages]
+[languages.zh]
+title = "Alatka 文档"
+weight = 1
+languageName = "中文"
+languageCode = "zh-CN"
+contentDir = "content/zh"
+[languages.zh.params]
+description = "Alatka 系列项目文档与技术博客"
+homeInfoParams = { Title = "Alatka 文档", Content = "项目文档与技术博客" }
+
+[languages.en]
+title = "Alatka Docs"
+weight = 2
+languageName = "English"
+languageCode = "en"
+contentDir = "content/en"
+[languages.en.params]
+description = "Documentation and technical blog for Alatka projects"
+homeInfoParams = { Title = "Alatka Docs", Content = "Project documentation and technical blog" }
+
+[params]
+env = "production"
+defaultTheme = "auto"
+ShowShareButtons = false
+ShowReadingTime = true
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+ShowRssButtonInSectionTermList = true
+UseHugoToc = true
+disableSpecial1stPost = false
+disableScrollToTop = false
+comments = false
+hidemeta = false
+showtoc = true
+tocopen = false
+
+[params.assets]
+disableHLJS = true
+disableFingerprinting = false
+
+[markup]
+[markup.goldmark.renderer]
+unsafe = true
+[markup.highlight]
+noClasses = false
+style = "dracula"
+
+[menu]
+[[menu.main]]
+identifier = "docs"
+name = "文档"
+url = "/docs/"
+weight = 10
+[[menu.main]]
+identifier = "blog"
+name = "博客"
+url = "/posts/"
+weight = 20
